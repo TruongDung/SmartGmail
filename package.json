@@ -1,0 +1,17 @@
+{
+  "name": "gmail-agentic-replier",
+  "version": "1.0.0",
+  "description": "Agentic Gmail assistant that reads unread email and drafts or sends AI replies.",
+  "main": "src/agent.js",
+  "scripts": {
+    "start": "node src/agent.js",
+    "once": "node src/agent.js --once",
+    "auth": "node src/auth.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "googleapis": "^171.4.0",
+    "node-cron": "^4.2.1",
+    "openai": "^6.37.0"
+  }
+}
